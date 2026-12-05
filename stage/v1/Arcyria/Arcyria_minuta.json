@@ -2,6 +2,7 @@
  "genus": "Arcyria",
  "name": "minuta",
  "date": [
+  "11/28/2026,29710015808682134",
   "09/07/2025,24352370271113408",
   "06/01/2025,9909529999157342",
   "07/04/2024,7604467602996938",
@@ -514,6 +515,34 @@
   {
    "author": "陳麗紅",
    "image_src": "Arcyria_minuta_d2ed96f0-9107-11f0-a402-47ccd6b69d94_5.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Arcyria_minuta_29710015808682134_7b2b1890-f05e-11f1-b7b0-77fd43f6a392_1.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Arcyria_minuta_29710015808682134_7b2b1890-f05e-11f1-b7b0-77fd43f6a392_2.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Arcyria_minuta_29710015808682134_7b2b1890-f05e-11f1-b7b0-77fd43f6a392_3.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Arcyria_minuta_29710015808682134_7b2b1890-f05e-11f1-b7b0-77fd43f6a392_4.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Arcyria_minuta_29710015808682134_7b2b1890-f05e-11f1-b7b0-77fd43f6a392_5.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Arcyria_minuta_29710015808682134_7b2b1890-f05e-11f1-b7b0-77fd43f6a392_6.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Arcyria_minuta_29710015808682134_7b2b1890-f05e-11f1-b7b0-77fd43f6a392_7.jpg"
   }
  ],
  "names_zhcn": [
@@ -563,5 +592,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/156404988/thumb.jpg"
   }
  ],
- "timestamp": "20261205-094720"
+ "timestamp": "20261205-202923"
 }
