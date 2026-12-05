@@ -2,6 +2,7 @@
  "genus": "Coprinellus",
  "name": "disseminatus",
  "date": [
+  "11/28/2026,29674811122202603",
   "11/04/2026,29250838981266488",
   "10/20/2026,28969060902777632",
   "06/25/2026,27346485531701852",
@@ -431,6 +432,38 @@
   {
    "author": "何俊霖",
    "image_src": "Coprinellus_disseminatus_28969060902777632_35f30a80-cdae-11f1-8e23-4d99d3ba3677_4.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinellus_disseminatus_29674811122202603_bd80dc10-ef10-11f1-8bf8-c174d61e2d33_1.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinellus_disseminatus_29674811122202603_bd80dc10-ef10-11f1-8bf8-c174d61e2d33_2.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinellus_disseminatus_29674811122202603_bd80dc10-ef10-11f1-8bf8-c174d61e2d33_3.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinellus_disseminatus_29674811122202603_bd80dc10-ef10-11f1-8bf8-c174d61e2d33_4.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinellus_disseminatus_29674811122202603_bd80dc10-ef10-11f1-8bf8-c174d61e2d33_5.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinellus_disseminatus_29674811122202603_bd80dc10-ef10-11f1-8bf8-c174d61e2d33_6.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinellus_disseminatus_29674811122202603_bd80dc10-ef10-11f1-8bf8-c174d61e2d33_7.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinellus_disseminatus_29674811122202603_bd80dc10-ef10-11f1-8bf8-c174d61e2d33_8.jpg"
   }
  ],
  "names_zhcn": [
@@ -488,5 +521,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/162946776/thumb.jpeg"
   }
  ],
- "timestamp": "20261127-193202"
+ "timestamp": "20261205-094720"
 }
