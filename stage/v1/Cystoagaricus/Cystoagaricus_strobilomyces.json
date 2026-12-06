@@ -2,6 +2,7 @@
  "genus": "Cystoagaricus",
  "name": "strobilomyces",
  "date": [
+  "12/02/2026,29740245045659210",
   "04/03/2024,7215215158588853"
  ],
  "names_zhtw": [
@@ -53,6 +54,34 @@
   {
    "author": "江志緯",
    "image_src": "Cystoagaricus_strobilomyces_7215215158588853_b4bc9540-f133-11f1-a9d6-77c5c8ed2927_11.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Cystoagaricus_strobilomyces_29740245045659210_15212280-f165-11f1-8161-137f145d5b51_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Cystoagaricus_strobilomyces_29740245045659210_15212280-f165-11f1-8161-137f145d5b51_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Cystoagaricus_strobilomyces_29740245045659210_15212280-f165-11f1-8161-137f145d5b51_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Cystoagaricus_strobilomyces_29740245045659210_15212280-f165-11f1-8161-137f145d5b51_4.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Cystoagaricus_strobilomyces_29740245045659210_15212280-f165-11f1-8161-137f145d5b51_5.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Cystoagaricus_strobilomyces_29740245045659210_15212280-f165-11f1-8161-137f145d5b51_6.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Cystoagaricus_strobilomyces_29740245045659210_15212280-f165-11f1-8161-137f145d5b51_7.jpg"
   }
  ],
  "names_zhcn": [
@@ -107,5 +136,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/181640919/square.jpg"
   }
  ],
- "timestamp": "20261206-183557"
+ "timestamp": "20261206-191144"
 }
