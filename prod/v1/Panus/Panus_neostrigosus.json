@@ -9,6 +9,7 @@
   }
  ],
  "date": [
+  "11/28/2026,29700218259661889",
   "06/27/2026,27383371431346595",
   "10/29/2025,24848776791472751",
   "07/15/2025,23868826626134444",
@@ -384,6 +385,30 @@
   {
    "author": "陳中城",
    "image_src": "Panus_neostrigosus_e448f840-727a-11f1-ba2e-3b972c8fe83b_17.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Panus_neostrigosus_29700218259661889_0b069000-f052-11f1-b7b0-77fd43f6a392_1.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Panus_neostrigosus_29700218259661889_0b069000-f052-11f1-b7b0-77fd43f6a392_2.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Panus_neostrigosus_29700218259661889_0b069000-f052-11f1-b7b0-77fd43f6a392_3.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Panus_neostrigosus_29700218259661889_0b069000-f052-11f1-b7b0-77fd43f6a392_4.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Panus_neostrigosus_29700218259661889_0b069000-f052-11f1-b7b0-77fd43f6a392_5.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Panus_neostrigosus_29700218259661889_0b069000-f052-11f1-b7b0-77fd43f6a392_6.jpg"
   }
  ],
  "names_zhcn": [
@@ -413,13 +438,17 @@
   "StalkDiamRangeValuess": "3,15",
   "StalkLengthRangeValuess": "10,20",
   "HeightRangeValuess": "",
-  "Rareness": "",
+  "Rareness": "common",
+  "Elevation": "low",
+  "Tropical": "",
   "Seasons": "",
   "GrowthType": "",
   "GrowthEnv": "wood",
+  "NearHome": "",
   "Bruising": "",
   "Bioluminescent": "",
   "Edible": "",
+  "Cultivated": "",
   "Smell": "",
   "Taste": "",
   "LookAlikes": "Lentinus velutinus,Panus strigellus,",
@@ -437,5 +466,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/60452280/thumb.jpeg"
   }
  ],
- "timestamp": "20261108-172617"
+ "timestamp": "20261206-162720"
 }
