@@ -2,6 +2,7 @@
  "genus": "Hericium",
  "name": "erinaceus",
  "date": [
+  "11/20/2026,29504558622561188",
   "11/21/2025,25048808724802889",
   "11/12/2024,8499491813494508",
   "12/14/2023,6743579205752453",
@@ -129,6 +130,10 @@
   {
    "author": "陳麗紅",
    "image_src": "Hericium_erinaceum_69fb1d30-c793-11f0-aace-b9f8ed277f98_4.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Hericium_erinaceus_29504558622561188_93b22fe0-f142-11f1-a9d6-77c5c8ed2927_1.jpg"
   }
  ],
  "names_zhcn": [
@@ -183,5 +188,5 @@
    "src": "https://static.inaturalist.org/photos/170247695/square.jpg"
   }
  ],
- "timestamp": "20261205-202923"
+ "timestamp": "20261206-151645"
 }

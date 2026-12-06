@@ -2,8 +2,14 @@
  "name": "Erysiphe",
  "zhtw": "白粉菌屬",
  "zhcn": "白粉菌属",
- "timestamp": "20261205-202923",
+ "timestamp": "20261206-151645",
  "list": [
+  {
+   "name": "Erysiphe euonymicola",
+   "zhtw": "衛矛白粉病",
+   "zhcn": "卫矛白粉病",
+   "img": "Erysiphe_euonymicola_9219678681475814_27fa6460-f143-11f1-a9d6-77c5c8ed2927_1.jpg"
+  },
   {
    "name": "Erysiphe ipomoeae",
    "zhtw": "野牽牛白粉菌",

@@ -4,6 +4,7 @@
  "date": [
   "11/21/2026,29522111307472586",
   "11/20/2026,29494376186912765",
+  "11/17/2026,29438354629181588",
   "11/16/2026,29452806944403023",
   "11/16/2026,29472065482477169",
   "11/16/2026,29489289407421443",
@@ -792,6 +793,30 @@
   {
    "author": "吳湯姆",
    "image_src": "Omphalotus_guepiniiformis_27935268879490178_282f7920-ec98-11f1-832a-bdd6849a7fe4_16.jpg"
+  },
+  {
+   "author": "蔡古媧",
+   "image_src": "Omphalotus_guepiniiformis_29438354629181588_9c882330-f13e-11f1-a9d6-77c5c8ed2927_1.jpg"
+  },
+  {
+   "author": "蔡古媧",
+   "image_src": "Omphalotus_guepiniiformis_29438354629181588_9c882330-f13e-11f1-a9d6-77c5c8ed2927_2.jpg"
+  },
+  {
+   "author": "蔡古媧",
+   "image_src": "Omphalotus_guepiniiformis_29438354629181588_9c882330-f13e-11f1-a9d6-77c5c8ed2927_3.jpg"
+  },
+  {
+   "author": "蔡古媧",
+   "image_src": "Omphalotus_guepiniiformis_29438354629181588_9c882330-f13e-11f1-a9d6-77c5c8ed2927_4.jpg"
+  },
+  {
+   "author": "蔡古媧",
+   "image_src": "Omphalotus_guepiniiformis_29438354629181588_9c882330-f13e-11f1-a9d6-77c5c8ed2927_5.jpg"
+  },
+  {
+   "author": "蔡古媧",
+   "image_src": "Omphalotus_guepiniiformis_29438354629181588_9c882330-f13e-11f1-a9d6-77c5c8ed2927_6.jpg"
   }
  ],
  "synonym": [
@@ -852,5 +877,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/249023134/square.jpg"
   }
  ],
- "timestamp": "20261205-202923"
+ "timestamp": "20261206-151645"
 }
