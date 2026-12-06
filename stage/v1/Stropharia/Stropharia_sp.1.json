@@ -66,17 +66,23 @@
   "StalkLengthRangeValuess": "",
   "HeightRangeValuess": "",
   "Rareness": "",
+  "Elevation": "",
+  "Tropical": "",
   "Seasons": "",
   "GrowthType": "grouped",
   "GrowthEnv": "wood",
+  "NearHome": "",
   "Bruising": "",
   "Bioluminescent": "",
   "Edible": "",
+  "Cultivated": "",
   "Smell": "",
   "Taste": "",
-  "LookAlikes": "",
+  "LookAlikes": "Stropharia aeruginosa,,",
   "Note": "黃藤球蓋菇，子實體幼時近球形、藍灰至墨綠色，密被白色絮狀菌幕殘餘；成熟後菌蓋開展、轉為粉灰藍綠色；菌褶直生、灰白色；菌柄被絮狀鱗片；生於黃藤等棕櫚科植物之腐朽莖幹上，為球蓋菇屬一尚未正式命名之種。",
-  "GrowthEco": "saprotrophic"
+  "GrowthEco": "saprotrophic",
+  "la_zhtw": "黃銅綠球蓋菇,,",
+  "la_zhcn": "黄铜绿球盖菇,,"
  },
- "timestamp": "20261206-151645"
+ "timestamp": "20261206-162720"
 }

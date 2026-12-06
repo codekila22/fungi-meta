@@ -2,6 +2,7 @@
  "genus": "Lobaria",
  "name": "isidiosa",
  "date": [
+  "11/16/2026,29525846013765782",
   "08/27/2022",
   "04/27/2022"
  ],
@@ -114,6 +115,30 @@
   {
    "author": "Sunny Wang",
    "image_src": "Lobaria_isidiosa_6_CC BY-NC_Sunny Wang.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Lobaria_isidiosa_29525846013765782_4787f650-f14b-11f1-8487-6523a1bc8326_1.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Lobaria_isidiosa_29525846013765782_4787f650-f14b-11f1-8487-6523a1bc8326_2.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Lobaria_isidiosa_29525846013765782_4787f650-f14b-11f1-8487-6523a1bc8326_3.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Lobaria_isidiosa_29525846013765782_4787f650-f14b-11f1-8487-6523a1bc8326_4.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Lobaria_isidiosa_29525846013765782_4787f650-f14b-11f1-8487-6523a1bc8326_5.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Lobaria_isidiosa_29525846013765782_4787f650-f14b-11f1-8487-6523a1bc8326_6.jpg"
   }
  ],
  "names_zhcn": [
@@ -162,5 +187,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/176458194/thumb.jpg"
   }
  ],
- "timestamp": "20261206-151645"
+ "timestamp": "20261206-162720"
 }

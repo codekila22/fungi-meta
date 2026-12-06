@@ -82,17 +82,30 @@
   "StalkLengthRangeValuess": "",
   "HeightRangeValuess": "",
   "Rareness": "",
+  "Elevation": "",
+  "Tropical": "",
   "Seasons": "",
   "GrowthType": "grouped",
-  "GrowthEnv": "wood",
+  "GrowthEnv": "wood,debris",
+  "NearHome": "",
   "Bruising": "",
   "Bioluminescent": "",
   "Edible": "",
+  "Cultivated": "",
   "Smell": "",
   "Taste": "",
   "LookAlikes": "",
   "Note": "皺皮囊皮菇，種小名strobilomyces意為「似松果菇屬（Strobilomyces）」，指其菌蓋密布深色反卷鱗片、外觀似松果而得名。子實體小型；菌蓋初近球形至鐘形，後漸開展，表面密布褐至暗褐色反卷鱗片，底色灰褐；菌柄細長、被同色鱗片，中空；菌褶直生，成熟轉暗褐色。腐生，多叢生於腐木或富含有機質之土壤與落葉堆上。",
   "GrowthEco": "saprotrophic"
  },
- "timestamp": "20261206-151645"
+ "inaturalist": [
+  {
+   "name": "Cystoagaricus strobilomyces",
+   "cname": "",
+   "cname_zh": "",
+   "url": "https://www.inaturalist.org/taxa/409388",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/181640919/square.jpg"
+  }
+ ],
+ "timestamp": "20261206-162720"
 }
