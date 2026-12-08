@@ -2,10 +2,12 @@
  "genus": "Xylaria",
  "name": "ochraceostroma",
  "date": [
+  "09/05/2026,28397747303242331",
   "04/15/2026,26680328014984277"
  ],
  "names_zhtw": [
-  "赭黃炭角菌"
+  "赭黃炭角菌",
+  "赭柄炭角菌"
  ],
  "names_en": [],
  "url": "26680328014984277",
@@ -65,10 +67,35 @@
   {
    "author": "何俊霖",
    "image_src": "Xylaria_ochraceostroma_0a9c2b20-66fa-11f1-8097-490244077f1a_14.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Xylaria_ochraceostroma_28397747303242331_1502a740-f2d4-11f1-982e-4157e01bafe2_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Xylaria_ochraceostroma_28397747303242331_1502a740-f2d4-11f1-982e-4157e01bafe2_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Xylaria_ochraceostroma_28397747303242331_1502a740-f2d4-11f1-982e-4157e01bafe2_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Xylaria_ochraceostroma_28397747303242331_1502a740-f2d4-11f1-982e-4157e01bafe2_4.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Xylaria_ochraceostroma_28397747303242331_1502a740-f2d4-11f1-982e-4157e01bafe2_5.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Xylaria_ochraceostroma_28397747303242331_1502a740-f2d4-11f1-982e-4157e01bafe2_6.jpg"
   }
  ],
  "names_zhcn": [
-  "赭黄炭角菌"
+  "赭黄炭角菌",
+  "赭柄炭角菌"
  ],
  "meta": {
   "CapColors": "4294967295,4278190080",
@@ -115,5 +142,5 @@
    "src": ""
   }
  ],
- "timestamp": "20261208-142605"
+ "timestamp": "20261208-151306"
 }

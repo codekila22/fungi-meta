@@ -2,6 +2,7 @@
  "genus": "Flammulina",
  "name": "filiformis",
  "date": [
+  "12/07/2026,29755679524115762",
   "01/30/2026,25656649517352137",
   "01/17/2026,25553610034322753",
   "01/06/2026,25440014295682328",
@@ -534,6 +535,46 @@
   {
    "author": "陳雅芬",
    "image_src": "Flammulina_filiformis_a86dc600-fe5f-11f0-8c9c-f5b624ec92ba_6.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Flammulina_filiformis_29755679524115762_a2ec3160-f2d5-11f1-982e-4157e01bafe2_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Flammulina_filiformis_29755679524115762_a2ec3160-f2d5-11f1-982e-4157e01bafe2_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Flammulina_filiformis_29755679524115762_a2ec3160-f2d5-11f1-982e-4157e01bafe2_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Flammulina_filiformis_29755679524115762_a2ec3160-f2d5-11f1-982e-4157e01bafe2_4.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Flammulina_filiformis_29755679524115762_a2ec3160-f2d5-11f1-982e-4157e01bafe2_5.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Flammulina_filiformis_29755679524115762_a2ec3160-f2d5-11f1-982e-4157e01bafe2_6.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Flammulina_filiformis_29755679524115762_a2ec3160-f2d5-11f1-982e-4157e01bafe2_7.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Flammulina_filiformis_29755679524115762_a2ec3160-f2d5-11f1-982e-4157e01bafe2_8.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Flammulina_filiformis_29755679524115762_a2ec3160-f2d5-11f1-982e-4157e01bafe2_9.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Flammulina_filiformis_29755679524115762_a2ec3160-f2d5-11f1-982e-4157e01bafe2_10.jpg"
   }
  ],
  "names_zhcn": [
@@ -569,6 +610,7 @@
   "Seasons": "spring,autumn,winter",
   "GrowthType": "grouped",
   "GrowthEnv": "wood",
+  "NearHome": "",
   "Bruising": "no",
   "Bioluminescent": "no",
   "Edible": "edible,medicinal",
@@ -576,7 +618,7 @@
   "Smell": "",
   "Taste": "",
   "LookAlikes": "",
-  "Note": "金針菇，菌蓋橙褐色黏滑，菌柄基部密被黑褐色絨毛，晚秋至春季發生。種小名filiformis意為「絲狀的」，指其栽培時細長如絲之柄。野生者蓋、橙黃至紅褐而周邊色淡；菌褶白至淡黃而彎生；柄軟骨質、上部色淡而下部暗褐絨質；叢生於朴樹、柿等闊葉樹之枯幹上。本種為東亞之金針菇，昔併於絨柄金錢菌（F. velutipes）後分立。",
+  "Note": "金針菇，菌蓋橙褐色黏滑，菌柄基部密被黑褐色絨毛，晚秋至春季發生。種小名filiformis意為「絲狀的」，指其栽培時細長如絲之柄。野生者蓋、橙黃至紅褐而周邊色淡；菌褶白至淡黃而彎生；柄軟骨質、上部色淡而下部暗褐絨質；叢生於朴樹、柿等闊葉樹之枯幹上。本種為東亞之金針菇，昔併於絨柄金錢菌（F. velutipes）後分立。\n在很少數機會下，可能在平地低海拔地區住家附近發現，可能是食用金針菇的孢子繁殖發展成子實體。",
   "GrowthEco": "saprotrophic"
  },
  "inaturalist": [
@@ -588,5 +630,5 @@
    "src": "https://static.inaturalist.org/photos/253431866/thumb.jpeg"
   }
  ],
- "timestamp": "20261208-142605"
+ "timestamp": "20261208-151306"
 }
