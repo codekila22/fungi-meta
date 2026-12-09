@@ -2,6 +2,7 @@
  "genus": "Coprinopsis",
  "name": "coniophora",
  "date": [
+  "12/08/2026,29770919972591717",
   "11/17/2026,29458407173843000",
   "08/22/2026,28123690307314700",
   "07/08/2023,6173067136136999",
@@ -183,6 +184,10 @@
   {
    "author": "蔣珮瑩",
    "image_src": "Coprinopsis_coniophora_29458407173843000_f47d6140-f13e-11f1-a9d6-77c5c8ed2927_5.jpg"
+  },
+  {
+   "author": "徐秀團",
+   "image_src": "Coprinopsis_coniophora_29770919972591717_c621cfd0-f2f5-11f1-a92a-99aa7dbc0651_1.jpg"
   }
  ],
  "names_zhcn": [
@@ -237,5 +242,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/4126224/thumb.jpg"
   }
  ],
- "timestamp": "20261208-151306"
+ "timestamp": "20261209-114258"
 }

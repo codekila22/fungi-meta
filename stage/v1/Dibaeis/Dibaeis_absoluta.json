@@ -2,6 +2,7 @@
  "genus": "Dibaeis",
  "name": "absoluta",
  "date": [
+  "12/07/2026,29774710368879344",
   "06/26/2026,27394375603579511",
   "06/05/2025,9950239065086435",
   "01/05/2025,8824425337667819",
@@ -166,6 +167,26 @@
   {
    "author": "江志緯",
    "image_src": "Dibaeis_absoluta_95bf0900-5b0e-11f0-9fd7-e37c8d3b643f_9.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Dibaeis_absoluta_29774710368879344_08c85200-f382-11f1-b47e-ebb8bf2091c2_1.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Dibaeis_absoluta_29774710368879344_08c85200-f382-11f1-b47e-ebb8bf2091c2_2.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Dibaeis_absoluta_29774710368879344_08c85200-f382-11f1-b47e-ebb8bf2091c2_3.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Dibaeis_absoluta_29774710368879344_08c85200-f382-11f1-b47e-ebb8bf2091c2_4.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Dibaeis_absoluta_29774710368879344_08c85200-f382-11f1-b47e-ebb8bf2091c2_5.jpg"
   }
  ],
  "synonym": [
@@ -224,5 +245,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/64528105/thumb.jpeg"
   }
  ],
- "timestamp": "20261208-151306"
+ "timestamp": "20261209-114258"
 }

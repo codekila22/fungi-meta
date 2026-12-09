@@ -9,6 +9,7 @@
   }
  ],
  "date": [
+  "12/08/2026,29774271308923250",
   "11/28/2026,29700218259661889",
   "06/27/2026,27383371431346595",
   "10/29/2025,24848776791472751",
@@ -409,6 +410,14 @@
   {
    "author": "江志緯",
    "image_src": "Panus_neostrigosus_29700218259661889_0b069000-f052-11f1-b7b0-77fd43f6a392_6.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Panus_neostrigosus_29774271308923250_413b52c0-f30c-11f1-a92a-99aa7dbc0651_1.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Panus_neostrigosus_29774271308923250_413b52c0-f30c-11f1-a92a-99aa7dbc0651_2.jpg"
   }
  ],
  "names_zhcn": [
@@ -466,5 +475,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/60452280/thumb.jpeg"
   }
  ],
- "timestamp": "20261208-151306"
+ "timestamp": "20261209-114258"
 }
