@@ -2,6 +2,7 @@
  "genus": "Crepidotus",
  "name": "epibryus",
  "date": [
+  "12/06/2026,29785931614423886",
   "07/16/2026,27604611479222588",
   "04/25/2025,9471019323008414",
   "04/02/2024,7169562596487443",
@@ -217,6 +218,38 @@
   {
    "author": "陳中城",
    "image_src": "Crepidotus_epibryus_27604611479222588_f8b566d0-810a-11f1-96ce-a196742d6eab_7.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_epibryus_29785931614423886_9b07aa70-f3bf-11f1-987a-3967db814592_1.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_epibryus_29785931614423886_9b07aa70-f3bf-11f1-987a-3967db814592_2.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_epibryus_29785931614423886_9b07aa70-f3bf-11f1-987a-3967db814592_3.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_epibryus_29785931614423886_9b07aa70-f3bf-11f1-987a-3967db814592_4.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_epibryus_29785931614423886_9b07aa70-f3bf-11f1-987a-3967db814592_5.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_epibryus_29785931614423886_9b07aa70-f3bf-11f1-987a-3967db814592_6.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_epibryus_29785931614423886_9b07aa70-f3bf-11f1-987a-3967db814592_7.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_epibryus_29785931614423886_9b07aa70-f3bf-11f1-987a-3967db814592_8.jpg"
   }
  ],
  "names_zhcn": [
@@ -267,5 +300,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/2340472/thumb.jpg"
   }
  ],
- "timestamp": "20261209-114258"
+ "timestamp": "20261211-173059"
 }

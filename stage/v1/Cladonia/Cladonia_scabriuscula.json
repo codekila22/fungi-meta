@@ -2,6 +2,7 @@
  "genus": "Cladonia",
  "name": "scabriuscula",
  "date": [
+  "11/30/2026,29789058057444575",
   "03/23/2025,10056308381146169",
   "07/31/2021,3998495946927473"
  ],
@@ -68,6 +69,22 @@
   {
    "author": "Sunny Wang",
    "image_src": "Cladonia_scabriuscula_373e7e10-5c8a-11f0-8e32-d3001289228a_11.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Cladonia_scabriuscula_29789058057444575_f08dfca0-f3c5-11f1-987a-3967db814592_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Cladonia_scabriuscula_29789058057444575_f08dfca0-f3c5-11f1-987a-3967db814592_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Cladonia_scabriuscula_29789058057444575_f08dfca0-f3c5-11f1-987a-3967db814592_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Cladonia_scabriuscula_29789058057444575_f08dfca0-f3c5-11f1-987a-3967db814592_4.jpg"
   }
  ],
  "names_zhcn": [
@@ -119,5 +136,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/103378346/thumb.jpg"
   }
  ],
- "timestamp": "20261209-114258"
+ "timestamp": "20261211-173059"
 }

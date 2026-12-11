@@ -2,6 +2,7 @@
  "genus": "Orbilia",
  "name": "auricolor",
  "date": [
+  "12/06/2026,29806982602318787",
   "11/13/2026,29407922545558130",
   "04/21/2026,26511509515199462",
   "02/18/2026,29162832633400457",
@@ -259,6 +260,34 @@
   {
    "author": "蔣珮瑩",
    "image_src": "Orbilia_auricolor_29407922545558130_267feba0-f13e-11f1-a9d6-77c5c8ed2927_7.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Orbilia_auricolor_29806982602318787_078b1520-f545-11f1-a519-3103cab36db4_1.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Orbilia_auricolor_29806982602318787_078b1520-f545-11f1-a519-3103cab36db4_2.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Orbilia_auricolor_29806982602318787_078b1520-f545-11f1-a519-3103cab36db4_3.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Orbilia_auricolor_29806982602318787_078b1520-f545-11f1-a519-3103cab36db4_4.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Orbilia_auricolor_29806982602318787_078b1520-f545-11f1-a519-3103cab36db4_5.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Orbilia_auricolor_29806982602318787_078b1520-f545-11f1-a519-3103cab36db4_6.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Orbilia_auricolor_29806982602318787_078b1520-f545-11f1-a519-3103cab36db4_7.jpg"
   }
  ],
  "names_zhcn": [
@@ -309,5 +338,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/156839862/thumb.jpg"
   }
  ],
- "timestamp": "20261209-114258"
+ "timestamp": "20261211-173059"
 }

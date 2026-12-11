@@ -2,6 +2,7 @@
  "genus": "Collybia",
  "name": "kurara",
  "date": [
+  "12/03/2026,29822118014138579",
   "09/02/2026,28240668895616840",
   "05/09/2026,26730670086616736",
   "10/30/2025,24835370899480007",
@@ -309,6 +310,22 @@
   {
    "author": "吳湯姆",
    "image_src": "Collybia_kurara_28240668895616840_5e0d9ca0-a762-11f1-9d91-3d436325414c_9.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Collybia_kurara_29822118014138579_d5ed3570-f544-11f1-a519-3103cab36db4_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Collybia_kurara_29822118014138579_d5ed3570-f544-11f1-a519-3103cab36db4_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Collybia_kurara_29822118014138579_d5ed3570-f544-11f1-a519-3103cab36db4_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Collybia_kurara_29822118014138579_d5ed3570-f544-11f1-a519-3103cab36db4_4.jpg"
   }
  ],
  "names_zhcn": [
@@ -365,5 +382,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/154329688/thumb.jpg"
   }
  ],
- "timestamp": "20261209-114258"
+ "timestamp": "20261211-173059"
 }

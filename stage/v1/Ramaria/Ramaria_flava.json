@@ -13,6 +13,10 @@
  "url": "788903541220079",
  "images": [
   {
+   "author": "陳麗紅",
+   "image_src": "Ramaria_flava_29772175849132796_28482790-f2f6-11f1-a92a-99aa7dbc0651_5.jpg"
+  },
+  {
    "author": "柯文俊",
    "image_src": "Ramaria_flava_2_CC BY-NC.jpg"
   },
@@ -70,10 +74,6 @@
   },
   {
    "author": "陳麗紅",
-   "image_src": "Ramaria_flava_29772175849132796_28482790-f2f6-11f1-a92a-99aa7dbc0651_5.jpg"
-  },
-  {
-   "author": "陳麗紅",
    "image_src": "Ramaria_flava_29772175849132796_28482790-f2f6-11f1-a92a-99aa7dbc0651_6.jpg"
   }
  ],
@@ -124,5 +124,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/201088258/thumb.jpeg"
   }
  ],
- "timestamp": "20261209-114258"
+ "timestamp": "20261211-173059"
 }
