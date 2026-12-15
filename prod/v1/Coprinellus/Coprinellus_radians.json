@@ -2,6 +2,7 @@
  "genus": "Coprinellus",
  "name": "radians",
  "date": [
+  "12/08/2026,29822312024119178",
   "06/26/2025,9965433456900329",
   "04/28/2025,9494180924025587",
   "04/04/2025,9335264863250528",
@@ -375,6 +376,26 @@
   {
    "author": "江志緯",
    "image_src": "Coprinellus_radians_cf8c6340-533d-11f0-b94b-3109807a1cfe_10.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Coprinellus_radians_29822312024119178_f20c5bf0-f549-11f1-a519-3103cab36db4_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Coprinellus_radians_29822312024119178_f20c5bf0-f549-11f1-a519-3103cab36db4_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Coprinellus_radians_29822312024119178_f20c5bf0-f549-11f1-a519-3103cab36db4_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Coprinellus_radians_29822312024119178_f20c5bf0-f549-11f1-a519-3103cab36db4_4.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Coprinellus_radians_29822312024119178_f20c5bf0-f549-11f1-a519-3103cab36db4_5.jpg"
   }
  ],
  "names_zhcn": [
@@ -430,5 +451,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/22936014/thumb.jpeg"
   }
  ],
- "timestamp": "20261206-191144"
+ "timestamp": "20261215-183230"
 }

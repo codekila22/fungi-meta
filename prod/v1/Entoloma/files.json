@@ -2,7 +2,7 @@
  "name": "Entoloma",
  "zhtw": "粉褶菌屬",
  "zhcn": "粉褶菌属",
- "timestamp": "20261206-191144",
+ "timestamp": "20261215-183230",
  "list": [
   {
    "name": "Entoloma aff. perumbilicatum",
@@ -99,6 +99,12 @@
    "zhtw": "藍黑粉褶菌",
    "zhcn": "蓝黑粉褶菌",
    "img": "Entoloma_cyanoniger_1_CC BY-NC_Hannah Wang.jpg"
+  },
+  {
+   "name": "Entoloma daphnis",
+   "zhtw": "藍蝶粉褶菌",
+   "zhcn": "蓝蝶粉褶菌",
+   "img": "Entoloma_daphnis_29848002948216752_4ac769a0-f6cc-11f1-872c-c14bbe9d81c6_1.jpg"
   },
   {
    "name": "Entoloma erhardii",
