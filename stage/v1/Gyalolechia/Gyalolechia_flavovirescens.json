@@ -7,7 +7,8 @@
   "09/18/2024,8102536599856700",
   "03/28/2024,7156943911082645",
   "03/16/2024,7110907895686247",
-  "07/23/2022,3243283105991310"
+  "07/23/2022,3243283105991310",
+  "10/25/2019,29902018256148554"
  ],
  "names_zhtw": [
   "黃綠金盤衣",
@@ -213,6 +214,22 @@
   {
    "author": "江志緯",
    "image_src": "Caloplaca_flavovirescens_b4740af0-6704-11f1-b480-9d1fe0e9fd49_10.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Gyalolechia_flavovirescens_29902018256148554_4bb679d0-f917-11f1-9bb4-c33263be646f_1.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Gyalolechia_flavovirescens_29902018256148554_4bb679d0-f917-11f1-9bb4-c33263be646f_2.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Gyalolechia_flavovirescens_29902018256148554_4bb679d0-f917-11f1-9bb4-c33263be646f_3.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Gyalolechia_flavovirescens_29902018256148554_4bb679d0-f917-11f1-9bb4-c33263be646f_4.jpg"
   }
  ],
  "synonym": [
@@ -270,5 +287,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/602056003/square.jpg"
   }
  ],
- "timestamp": "20261216-121009"
+ "timestamp": "20261218-111056"
 }

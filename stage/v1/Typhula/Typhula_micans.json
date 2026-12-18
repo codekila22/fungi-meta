@@ -2,6 +2,7 @@
  "genus": "Typhula",
  "name": "micans",
  "date": [
+  "12/15/2026,29904587305891649",
   "02/01/2026,25671063749244047",
   "02/13/2025,9013823905394627",
   "02/02/2025,8950691491707869",
@@ -227,6 +228,26 @@
   {
    "author": "陳麗紅",
    "image_src": "Typhula_micans_b0075920-ff55-11f0-b183-3186185f650b_15.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Typhula_micans_29904587305891649_357e3120-fa7b-11f1-bef4-87fd5fc37f01_1.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Typhula_micans_29904587305891649_357e3120-fa7b-11f1-bef4-87fd5fc37f01_2.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Typhula_micans_29904587305891649_357e3120-fa7b-11f1-bef4-87fd5fc37f01_3.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Typhula_micans_29904587305891649_357e3120-fa7b-11f1-bef4-87fd5fc37f01_4.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Typhula_micans_29904587305891649_357e3120-fa7b-11f1-bef4-87fd5fc37f01_5.jpg"
   }
  ],
  "names_zhcn": [
@@ -277,5 +298,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/76919095/thumb.jpg"
   }
  ],
- "timestamp": "20261216-121009"
+ "timestamp": "20261218-111056"
 }
