@@ -2,7 +2,8 @@
  "genus": "Agaricus",
  "name": "lanipes",
  "date": [
-  "09/06/2025,24365413499809085"
+  "09/06/2025,24365413499809085",
+  "04/16/2024,29937890329228013"
  ],
  "names_zhtw": [
   "錦合蘑菇",
@@ -48,6 +49,26 @@
   {
    "author": "蔡古媧",
    "image_src": "Agaricus_lanipes_6c3015c0-9105-11f0-a402-47ccd6b69d94_9.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Agaricus_lanipes_29937890329228013_7c5a27a0-faaf-11f1-bef4-87fd5fc37f01_1.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Agaricus_lanipes_29937890329228013_7c5a27a0-faaf-11f1-bef4-87fd5fc37f01_2.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Agaricus_lanipes_29937890329228013_7c5a27a0-faaf-11f1-bef4-87fd5fc37f01_3.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Agaricus_lanipes_29937890329228013_7c5a27a0-faaf-11f1-bef4-87fd5fc37f01_4.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Agaricus_lanipes_29937890329228013_7c5a27a0-faaf-11f1-bef4-87fd5fc37f01_5.jpg"
   }
  ],
  "names_zhcn": [
@@ -99,5 +120,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/155913776/thumb.jpeg"
   }
  ],
- "timestamp": "20261218-111056"
+ "timestamp": "20261218-145400"
 }

@@ -9,6 +9,7 @@
   }
  ],
  "date": [
+  "11/03/2026,29937684929248553",
   "06/14/2026,27230243953326011",
   "03/28/2026,26230588163291600",
   "07/11/2025,10089437144499959",
@@ -16,8 +17,7 @@
   "01/02/2022,4500037803439949",
   "12/17/2021,4440655119378218",
   "08/12/2021,4028811963895871",
-  "01/09/2020,3425494244227649",
-  "06/21/2018,5877543299022719"
+  "01/09/2020,3425494244227649"
  ],
  "names_zhtw": [
   "簇生羽囊菌"
@@ -98,46 +98,6 @@
    "image_src": "Deflexula_fascicularis_3_CC BY-NC_Hannah Wang.jpg"
   },
   {
-   "author": "向高世",
-   "image_src": "Pterulicium_fasciculare_a082f750-d9bc-11ed-9e7c-79b5cc930170_1.jpg"
-  },
-  {
-   "author": "向高世",
-   "image_src": "Pterulicium_fasciculare_a082f750-d9bc-11ed-9e7c-79b5cc930170_2.jpg"
-  },
-  {
-   "author": "向高世",
-   "image_src": "Pterulicium_fasciculare_a082f750-d9bc-11ed-9e7c-79b5cc930170_3.jpg"
-  },
-  {
-   "author": "向高世",
-   "image_src": "Pterulicium_fasciculare_a082f750-d9bc-11ed-9e7c-79b5cc930170_4.jpg"
-  },
-  {
-   "author": "向高世",
-   "image_src": "Pterulicium_fasciculare_a082f750-d9bc-11ed-9e7c-79b5cc930170_5.jpg"
-  },
-  {
-   "author": "向高世",
-   "image_src": "Pterulicium_fasciculare_a082f750-d9bc-11ed-9e7c-79b5cc930170_6.jpg"
-  },
-  {
-   "author": "向高世",
-   "image_src": "Pterulicium_fasciculare_a082f750-d9bc-11ed-9e7c-79b5cc930170_7.jpg"
-  },
-  {
-   "author": "向高世",
-   "image_src": "Pterulicium_fasciculare_a082f750-d9bc-11ed-9e7c-79b5cc930170_8.jpg"
-  },
-  {
-   "author": "向高世",
-   "image_src": "Pterulicium_fasciculare_a082f750-d9bc-11ed-9e7c-79b5cc930170_9.jpg"
-  },
-  {
-   "author": "向高世",
-   "image_src": "Pterulicium_fasciculare_a082f750-d9bc-11ed-9e7c-79b5cc930170_10.jpg"
-  },
-  {
    "author": "陳麗紅",
    "image_src": "Pterulicium_fasciculare_ff7bcae0-ac78-11ee-80c0-4deedd6efbb4_1.jpg"
   },
@@ -216,6 +176,22 @@
   {
    "author": "徐秀團",
    "image_src": "Pterulicium_fasciculare_c1ce7440-2b10-11f1-84fe-4b993b147956_3.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_fasciculare_29937684929248553_b3931390-faae-11f1-bef4-87fd5fc37f01_1.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_fasciculare_29937684929248553_b3931390-faae-11f1-bef4-87fd5fc37f01_2.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_fasciculare_29937684929248553_b3931390-faae-11f1-bef4-87fd5fc37f01_3.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_fasciculare_29937684929248553_b3931390-faae-11f1-bef4-87fd5fc37f01_4.jpg"
   }
  ],
  "names_zhcn": [
@@ -245,17 +221,23 @@
   "StalkLengthRangeValuess": "",
   "HeightRangeValuess": "5,10",
   "Rareness": "",
+  "Elevation": "",
+  "Tropical": "",
   "Seasons": "",
   "GrowthType": "",
   "GrowthEnv": "wood",
+  "NearHome": "",
   "Bruising": "",
   "Bioluminescent": "",
   "Edible": "",
+  "Cultivated": "",
   "Smell": "",
   "Taste": "",
-  "LookAlikes": "",
+  "LookAlikes": "Pterulicium subsimplex,,",
   "Note": "簇生羽囊菌，種小名fasciculare意為「成束的」，指子實體叢生。子實體針狀至細分枝、白至淡黃、質韌，束生於腐木或落葉，形似微小珊瑚。",
-  "GrowthEco": "saprotrophic"
+  "GrowthEco": "saprotrophic",
+  "la_zhtw": "略簡羽囊菌,,",
+  "la_zhcn": "略简羽囊菌,,"
  },
  "inaturalist": [
   {
@@ -266,5 +248,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/71282278/thumb.jpeg"
   }
  ],
- "timestamp": "20261218-111056"
+ "timestamp": "20261218-145400"
 }

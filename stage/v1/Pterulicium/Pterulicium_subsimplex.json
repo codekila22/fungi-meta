@@ -12,7 +12,8 @@
   "06/26/2022,5017982311645493",
   "06/01/2022,4947788781998180",
   "04/01/2022,4785457221564671",
-  "08/15/2020,3016650058445405"
+  "08/15/2020,3016650058445405",
+  "06/21/2018,5877543299022719"
  ],
  "names_zhtw": [
   "略簡羽囊菌"
@@ -153,6 +154,46 @@
   {
    "author": "陳麗紅",
    "image_src": "Deflexula_subsimplex_311e4c30-66bc-11f1-beed-e1f2db233c75_4.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_subsimplex_5877543299022719_313f7860-faaf-11f1-bef4-87fd5fc37f01_1.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_subsimplex_5877543299022719_313f7860-faaf-11f1-bef4-87fd5fc37f01_2.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_subsimplex_5877543299022719_313f7860-faaf-11f1-bef4-87fd5fc37f01_3.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_subsimplex_5877543299022719_313f7860-faaf-11f1-bef4-87fd5fc37f01_4.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_subsimplex_5877543299022719_313f7860-faaf-11f1-bef4-87fd5fc37f01_5.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_subsimplex_5877543299022719_313f7860-faaf-11f1-bef4-87fd5fc37f01_6.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_subsimplex_5877543299022719_313f7860-faaf-11f1-bef4-87fd5fc37f01_7.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_subsimplex_5877543299022719_313f7860-faaf-11f1-bef4-87fd5fc37f01_8.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_subsimplex_5877543299022719_313f7860-faaf-11f1-bef4-87fd5fc37f01_9.jpg"
+  },
+  {
+   "author": "向高世",
+   "image_src": "Pterulicium_subsimplex_5877543299022719_313f7860-faaf-11f1-bef4-87fd5fc37f01_10.jpg"
   }
  ],
  "synonym": [
@@ -189,17 +230,23 @@
   "StalkLengthRangeValuess": "",
   "HeightRangeValuess": "10,40",
   "Rareness": "",
+  "Elevation": "",
+  "Tropical": "",
   "Seasons": "",
   "GrowthType": "",
   "GrowthEnv": "wood",
+  "NearHome": "",
   "Bruising": "",
   "Bioluminescent": "",
   "Edible": "",
+  "Cultivated": "",
   "Smell": "",
   "Taste": "",
-  "LookAlikes": "",
+  "LookAlikes": "Pterulicium fasciculare,,",
   "Note": "略簡羽囊菌，種小名subsimplex意為「近乎不分枝的」，指子實體少分枝。子實體針狀至細棒狀、白至淡黃色、質韌，束生於腐木或落葉上。",
-  "GrowthEco": "saprotrophic"
+  "GrowthEco": "saprotrophic",
+  "la_zhtw": "簇生羽囊菌,,",
+  "la_zhcn": "簇生羽囊菌,,"
  },
  "inaturalist": [
   {
@@ -210,5 +257,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/219652764/square.jpg"
   }
  ],
- "timestamp": "20261218-111056"
+ "timestamp": "20261218-145400"
 }
