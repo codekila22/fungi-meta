@@ -2,6 +2,7 @@
  "genus": "Galerina",
  "name": "sulciceps",
  "date": [
+  "12/03/2026,29858143750536005",
   "11/10/2026,29322219574128428",
   "11/06/2022,5399031836873870"
  ],
@@ -66,6 +67,22 @@
   {
    "author": "陳麗紅",
    "image_src": "Galerina_sulciceps_29322219574128428_9d7118e0-dd90-11f1-ae4b-41a28ee4beaa_5.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Galerina_sulciceps_29858143750536005_a58bf520-f90d-11f1-9bb4-c33263be646f_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Galerina_sulciceps_29858143750536005_a58bf520-f90d-11f1-9bb4-c33263be646f_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Galerina_sulciceps_29858143750536005_a58bf520-f90d-11f1-9bb4-c33263be646f_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Galerina_sulciceps_29858143750536005_a58bf520-f90d-11f1-9bb4-c33263be646f_4.jpg"
   }
  ],
  "names_zhcn": [
@@ -116,5 +133,5 @@
    "src": "https://static.inaturalist.org/photos/244429305/thumb.jpg"
   }
  ],
- "timestamp": "20261215-183230"
+ "timestamp": "20261219-083736"
 }

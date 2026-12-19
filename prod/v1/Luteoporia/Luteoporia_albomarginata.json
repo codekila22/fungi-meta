@@ -2,6 +2,7 @@
  "genus": "Luteoporia",
  "name": "albomarginata",
  "date": [
+  "11/23/2026,29833303966353317",
   "10/28/2024,8477193355724354",
   "09/12/2024,8045175325592828",
   "08/16/2024,7859238647519831",
@@ -162,6 +163,50 @@
   {
    "author": "陳麗紅",
    "image_src": "Luteoporia_albomarginata_d397bb70-9f19-11ef-9208-83602f1eade0_4.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Luteoporia_albomarginata_29833303966353317_72cc3950-fa8f-11f1-bef4-87fd5fc37f01_1.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Luteoporia_albomarginata_29833303966353317_72cc3950-fa8f-11f1-bef4-87fd5fc37f01_2.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Luteoporia_albomarginata_29833303966353317_72cc3950-fa8f-11f1-bef4-87fd5fc37f01_3.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Luteoporia_albomarginata_29833303966353317_72cc3950-fa8f-11f1-bef4-87fd5fc37f01_4.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Luteoporia_albomarginata_29833303966353317_72cc3950-fa8f-11f1-bef4-87fd5fc37f01_5.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Luteoporia_albomarginata_29833303966353317_72cc3950-fa8f-11f1-bef4-87fd5fc37f01_6.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Luteoporia_albomarginata_29833303966353317_72cc3950-fa8f-11f1-bef4-87fd5fc37f01_7.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Luteoporia_albomarginata_29833303966353317_72cc3950-fa8f-11f1-bef4-87fd5fc37f01_8.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Luteoporia_albomarginata_29833303966353317_72cc3950-fa8f-11f1-bef4-87fd5fc37f01_9.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Luteoporia_albomarginata_29833303966353317_72cc3950-fa8f-11f1-bef4-87fd5fc37f01_10.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Luteoporia_albomarginata_29833303966353317_72cc3950-fa8f-11f1-bef4-87fd5fc37f01_11.jpg"
   }
  ],
  "names_zhcn": [
@@ -191,12 +236,16 @@
   "StalkLengthRangeValuess": "",
   "HeightRangeValuess": "1,5",
   "Rareness": "",
-  "Seasons": "",
+  "Elevation": "mid",
+  "Tropical": "",
+  "Seasons": "spring,summer,autumn,winter",
   "GrowthType": "",
   "GrowthEnv": "wood",
+  "NearHome": "",
   "Bruising": "",
   "Bioluminescent": "",
   "Edible": "",
+  "Cultivated": "",
   "Smell": "",
   "Taste": "",
   "LookAlikes": "",
@@ -212,5 +261,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/157470605/thumb.jpg"
   }
  ],
- "timestamp": "20261215-183230"
+ "timestamp": "20261219-083736"
 }

@@ -2,6 +2,7 @@
  "genus": "Tubercularia",
  "name": "lateritia",
  "date": [
+  "11/27/2026,29936618746021838",
   "11/18/2026,29553343567682693",
   "03/15/2025,9199859860124363",
   "11/12/2024,8541744249269264",
@@ -211,6 +212,22 @@
   {
    "author": "蔣珮瑩",
    "image_src": "Tubercularia_lateritia_29553343567682693_bd0828a0-e7c8-11f1-8dd2-9336d543a28e_5.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Tubercularia_lateritia_29936618746021838_e7a6f3c0-fa97-11f1-bef4-87fd5fc37f01_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Tubercularia_lateritia_29936618746021838_e7a6f3c0-fa97-11f1-bef4-87fd5fc37f01_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Tubercularia_lateritia_29936618746021838_e7a6f3c0-fa97-11f1-bef4-87fd5fc37f01_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Tubercularia_lateritia_29936618746021838_e7a6f3c0-fa97-11f1-bef4-87fd5fc37f01_4.jpg"
   }
  ],
  "names_zhcn": [
@@ -240,12 +257,16 @@
   "StalkLengthRangeValuess": "",
   "HeightRangeValuess": "",
   "Rareness": "common",
-  "Seasons": "winter,autumn",
+  "Elevation": "",
+  "Tropical": "",
+  "Seasons": "spring,summer,winter,autumn",
   "GrowthType": "grouped",
   "GrowthEnv": "wood,fruit",
+  "NearHome": "",
   "Bruising": "",
   "Bioluminescent": "",
   "Edible": "",
+  "Cultivated": "",
   "Smell": "",
   "Taste": "",
   "LookAlikes": "",
@@ -261,5 +282,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/26049602/thumb.jpg"
   }
  ],
- "timestamp": "20261215-183230"
+ "timestamp": "20261219-083736"
 }

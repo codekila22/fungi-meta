@@ -2,6 +2,7 @@
  "genus": "Mucor",
  "name": "mucedo",
  "date": [
+  "12/08/2026,29857114123972301",
   "08/06/2026,28045397958477269",
   "07/16/2026,27612270165123386",
   "04/09/2025,24162234133460357",
@@ -206,6 +207,54 @@
   {
    "author": "陳麗紅",
    "image_src": "Mucor_mucedo_28045397958477269_73a759d0-9bd6-11f1-b846-b555569b07a8_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_4.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_5.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_6.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_7.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_8.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_9.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_10.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_11.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mucor_mucedo_29857114123972301_2f4d15d0-f910-11f1-9bb4-c33263be646f_12.jpg"
   }
  ],
  "names_zhcn": [
@@ -234,10 +283,10 @@
   "StalkDiamRangeValuess": "",
   "StalkLengthRangeValuess": "",
   "HeightRangeValuess": "",
-  "Rareness": "occacional",
+  "Rareness": "common",
   "Elevation": "",
   "Tropical": "",
-  "Seasons": "",
+  "Seasons": "spring,summer,autumn,winter",
   "GrowthType": "",
   "GrowthEnv": "ground,wood,leaves,fruit,stool",
   "NearHome": "",
@@ -259,5 +308,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/72209269/thumb.jpg"
   }
  ],
- "timestamp": "20261215-183230"
+ "timestamp": "20261219-083736"
 }

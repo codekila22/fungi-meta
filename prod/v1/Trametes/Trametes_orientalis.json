@@ -2,6 +2,7 @@
  "genus": "Trametes",
  "name": "orientalis",
  "date": [
+  "12/15/2026,29915844358099277",
   "03/31/2024,7161635077280195",
   "12/16/2022,5516127315164321",
   "02/12/2021"
@@ -75,6 +76,38 @@
   {
    "author": "柯文俊",
    "image_src": "Trametes_orientalis_1_CC BY-NC_柯文俊.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Trametes_orientalis_29915844358099277_e38be8e0-fa79-11f1-bef4-87fd5fc37f01_1.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Trametes_orientalis_29915844358099277_e38be8e0-fa79-11f1-bef4-87fd5fc37f01_2.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Trametes_orientalis_29915844358099277_e38be8e0-fa79-11f1-bef4-87fd5fc37f01_3.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Trametes_orientalis_29915844358099277_e38be8e0-fa79-11f1-bef4-87fd5fc37f01_4.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Trametes_orientalis_29915844358099277_e38be8e0-fa79-11f1-bef4-87fd5fc37f01_5.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Trametes_orientalis_29915844358099277_e38be8e0-fa79-11f1-bef4-87fd5fc37f01_6.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Trametes_orientalis_29915844358099277_e38be8e0-fa79-11f1-bef4-87fd5fc37f01_7.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Trametes_orientalis_29915844358099277_e38be8e0-fa79-11f1-bef4-87fd5fc37f01_8.jpg"
   }
  ],
  "names_zhcn": [
@@ -129,5 +162,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/30232189/thumb.jpeg"
   }
  ],
- "timestamp": "20261215-183230"
+ "timestamp": "20261219-083736"
 }

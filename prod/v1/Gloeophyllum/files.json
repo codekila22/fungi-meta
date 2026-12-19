@@ -2,13 +2,19 @@
  "name": "Gloeophyllum",
  "zhtw": "黏褶菌屬",
  "zhcn": "黏褶菌属",
- "timestamp": "20261215-183230",
+ "timestamp": "20261219-083736",
  "list": [
   {
    "name": "Gloeophyllum abietinum",
    "zhtw": "冷杉黏褶菌",
    "zhcn": "冷杉黏褶菌",
    "img": "Gloeophyllum_abietinum_057f5820-cc91-11ee-8985-cb1f4467ff2e_11.jpg"
+  },
+  {
+   "name": "Gloeophyllum sepiarium",
+   "zhtw": "深褐褶菌",
+   "zhcn": "深褐褶菌",
+   "img": "Gloeophyllum_sepiarium_29940646562285723_13fffc40-fb43-11f1-acb9-b96b736015af_1.jpg"
   },
   {
    "name": "Gloeophyllum trabeum",

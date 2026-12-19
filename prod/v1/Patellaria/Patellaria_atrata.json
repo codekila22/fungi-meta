@@ -2,6 +2,7 @@
  "genus": "Patellaria",
  "name": "atrata",
  "date": [
+  "12/15/2026,29904731349210578",
   "07/13/2026,27805218115828589",
   "11/21/2025,25056917870658641",
   "05/19/2025,9670970149679996",
@@ -176,6 +177,22 @@
   {
    "author": "黃金興",
    "image_src": "Patellaria_atrata_27805218115828589_46a46380-8e37-11f1-bdb3-bbb8d9d5caa1_7.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Patellaria_atrata_29904731349210578_05c3ace0-fa7a-11f1-bef4-87fd5fc37f01_1.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Patellaria_atrata_29904731349210578_05c3ace0-fa7a-11f1-bef4-87fd5fc37f01_2.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Patellaria_atrata_29904731349210578_05c3ace0-fa7a-11f1-bef4-87fd5fc37f01_3.jpg"
+  },
+  {
+   "author": "蔣珮瑩",
+   "image_src": "Patellaria_atrata_29904731349210578_05c3ace0-fa7a-11f1-bef4-87fd5fc37f01_4.jpg"
   }
  ],
  "names_zhcn": [
@@ -228,5 +245,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/31243289/thumb.jpg"
   }
  ],
- "timestamp": "20261215-183230"
+ "timestamp": "20261219-083736"
 }
