@@ -2,6 +2,7 @@
  "genus": "Crinipellis",
  "name": "scabella",
  "date": [
+  "12/18/2026,29968809539469425",
   "05/30/2025,9750612808382396",
   "04/13/2025,9390210481089299",
   "11/20/2024,8598693486907673",
@@ -443,6 +444,22 @@
   {
    "author": "蔣珮瑩",
    "image_src": "Crinipellis_scabella_dc058f10-4411-11f0-bc65-55748c26f2f0_15.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Crinipellis_scabella_29968809539469425_4713a270-fc48-11f1-8a54-d70e82654d4e_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Crinipellis_scabella_29968809539469425_4713a270-fc48-11f1-8a54-d70e82654d4e_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Crinipellis_scabella_29968809539469425_4713a270-fc48-11f1-8a54-d70e82654d4e_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Crinipellis_scabella_29968809539469425_4713a270-fc48-11f1-8a54-d70e82654d4e_4.jpg"
   }
  ],
  "names_zhcn": [
@@ -497,5 +514,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/243794544/thumb.jpg"
   }
  ],
- "timestamp": "20261219-083736"
+ "timestamp": "20261227-152138"
 }
