@@ -2,6 +2,7 @@
  "genus": "Marasmius",
  "name": "oreades",
  "date": [
+  "12/28/2026,30129611746722536",
   "08/27/2026,28154073360943061",
   "08/24/2026,28159419517075112",
   "06/15/2026,27226935770323496",
@@ -351,6 +352,14 @@
   {
    "author": "江志緯",
    "image_src": "Marasmius_oreades_28159419517075112_f759ef60-a291-11f1-b8e3-15633c4dd7f1_11.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Marasmius_oreades_30129611746722536_4934a5a0-04b7-11f2-b23e-756344aee21f_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Marasmius_oreades_30129611746722536_4934a5a0-04b7-11f2-b23e-756344aee21f_2.jpg"
   }
  ],
  "names_zhcn": [
@@ -405,5 +414,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/35760467/thumb.jpg"
   }
  ],
- "timestamp": "20261227-223831"
+ "timestamp": "20261231-093001"
 }

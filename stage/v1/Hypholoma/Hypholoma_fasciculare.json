@@ -2,6 +2,7 @@
  "genus": "Hypholoma",
  "name": "fasciculare",
  "date": [
+  "12/24/2026,30129446440072400",
   "07/28/2026,27792555663761501",
   "06/22/2026,27358225503861188",
   "11/07/2025,24938999345783828",
@@ -465,6 +466,30 @@
   {
    "author": "吳湯姆",
    "image_src": "Hypholoma_fasciculare_27792555663761501_3d4ab460-8d42-11f1-bf29-ad05579d1619_5.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Hypholoma_fasciculare_30129446440072400_349dff50-04b8-11f2-b23e-756344aee21f_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Hypholoma_fasciculare_30129446440072400_349dff50-04b8-11f2-b23e-756344aee21f_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Hypholoma_fasciculare_30129446440072400_349dff50-04b8-11f2-b23e-756344aee21f_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Hypholoma_fasciculare_30129446440072400_349dff50-04b8-11f2-b23e-756344aee21f_4.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Hypholoma_fasciculare_30129446440072400_349dff50-04b8-11f2-b23e-756344aee21f_5.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Hypholoma_fasciculare_30129446440072400_349dff50-04b8-11f2-b23e-756344aee21f_6.jpg"
   }
  ],
  "synonym": [
@@ -537,5 +562,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/42626654/thumb.jpeg"
   }
  ],
- "timestamp": "20261227-223831"
+ "timestamp": "20261231-093001"
 }

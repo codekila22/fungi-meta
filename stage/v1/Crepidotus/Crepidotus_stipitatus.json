@@ -2,6 +2,7 @@
  "genus": "Crepidotus",
  "name": "stipitatus",
  "date": [
+  "12/26/2026,30150673061283071",
   "01/04/2026,25436444386039319",
   "12/23/2025,25365757736441318",
   "04/09/2025,9420142728096074",
@@ -216,6 +217,26 @@
   {
    "author": "陳麗紅",
    "image_src": "Crepidotus_stipitatus_b1f13670-ec8b-11f0-ab68-2b02699d4b4d_7.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_stipitatus_30150673061283071_91271a30-04b4-11f2-b23e-756344aee21f_1.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_stipitatus_30150673061283071_91271a30-04b4-11f2-b23e-756344aee21f_2.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_stipitatus_30150673061283071_91271a30-04b4-11f2-b23e-756344aee21f_3.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_stipitatus_30150673061283071_91271a30-04b4-11f2-b23e-756344aee21f_4.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Crepidotus_stipitatus_30150673061283071_91271a30-04b4-11f2-b23e-756344aee21f_5.jpg"
   }
  ],
  "names_zhcn": [
@@ -265,5 +286,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/40742120/thumb.jpg"
   }
  ],
- "timestamp": "20261227-223831"
+ "timestamp": "20261231-093001"
 }
