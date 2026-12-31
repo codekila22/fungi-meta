@@ -2,6 +2,7 @@
  "genus": "Coprinopsis",
  "name": "friesii",
  "date": [
+  "12/26/2026,30099093223107722",
   "09/05/2026,28327412543609141",
   "07/18/2026,27733924816291253",
   "06/28/2026,27777088131974921",
@@ -466,6 +467,34 @@
   {
    "author": "姜淋友",
    "image_src": "Coprinopsis_friesii_28327412543609141_94c7d020-af0b-11f1-8294-a586e44ed557_3.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinopsis_friesii_30099093223107722_cef62850-04bf-11f2-b23e-756344aee21f_1.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinopsis_friesii_30099093223107722_cef62850-04bf-11f2-b23e-756344aee21f_2.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinopsis_friesii_30099093223107722_cef62850-04bf-11f2-b23e-756344aee21f_3.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinopsis_friesii_30099093223107722_cef62850-04bf-11f2-b23e-756344aee21f_4.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinopsis_friesii_30099093223107722_cef62850-04bf-11f2-b23e-756344aee21f_5.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinopsis_friesii_30099093223107722_cef62850-04bf-11f2-b23e-756344aee21f_6.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Coprinopsis_friesii_30099093223107722_cef62850-04bf-11f2-b23e-756344aee21f_7.jpg"
   }
  ],
  "names_zhcn": [
@@ -521,5 +550,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/108282291/thumb.jpeg"
   }
  ],
- "timestamp": "20261231-095648"
+ "timestamp": "20261231-102157"
 }

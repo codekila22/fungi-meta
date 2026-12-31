@@ -1,5 +1,5 @@
 {
- "timestamp": "20261231-095648",
+ "timestamp": "20261231-102157",
  "window_days": 30,
  "months": {
   "1": [
@@ -30,6 +30,7 @@
    "Annulohypoxylon stygium,幽隱環紋炭團菌,幽隐环纹炭团菌",
    "Atheniella adonis,美男艷小菇,美男艳小菇",
    "Exidia glandulosa,黑膠耳,黑胶耳",
+   "Lycogala epidendrum,粉瘤黏菌,粉瘤黏菌",
    "Lysurus arachnoideus,蛛網蛇頭菌,蛛网蛇头菌",
    "Microstoma floccosum,卷毛小口盤菌,卷毛小口盘菌",
    "Oudemansiella exannulata,無環小奧德蘑,无环小奥德蘑",
@@ -44,7 +45,6 @@
    "Favolaschia calocera,橘黃膠孔菌,橘黄胶孔菌",
    "Hydropisphaera angelicae,當歸水球殼,当归水球壳",
    "Irpex lacteus,乳白耙菌,乳白耙菌",
-   "Lycogala epidendrum,粉瘤黏菌,粉瘤黏菌",
    "Mycena leaiana,利氏小菇,利氏小菇",
    "Phaeolepiota aurea,金褐傘,金褐伞",
    "Phlebia tremellosus,膠質射脈菌,胶质射脉菌",
@@ -4624,6 +4624,7 @@
    "Lentinus brumalis,冬生斗菇,冬生斗菇",
    "Lentinus velutinus,絨毛斗菇,绒毛斗菇",
    "Lenzites betulina,樺褶孔菌,桦褶孔菌",
+   "Lycogala epidendrum,粉瘤黏菌,粉瘤黏菌",
    "Lycoperdon subincarnatum,亞肉色馬勃,亚肉色马勃",
    "Mucor mucedo,大毛黴,大毛霉",
    "Mycena leptocephala,狹頭小菇,狭头小菇",
@@ -4671,7 +4672,6 @@
    "Geastrum mirabile,木生地星,木生地星",
    "Gymnopus androsaceus,安絡金錢菌,安络金钱菌",
    "Lactarius gracilis,纖細乳菇,纤细乳菇",
-   "Lycogala epidendrum,粉瘤黏菌,粉瘤黏菌",
    "Marasmiellus cf. inodermatoides,疑似擬內皮微皮傘,疑似拟内皮微皮伞",
    "Mycena pura,潔小菇,洁小菇",
    "Pleurotus djamor,桃紅側耳,桃红侧耳",
