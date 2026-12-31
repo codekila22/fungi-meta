@@ -2,6 +2,7 @@
  "genus": "Mycena",
  "name": "alcalina",
  "date": [
+  "12/24/2026,30129328430084201",
   "11/16/2025,25057295510620877",
   "06/07/2025,9846500695460273",
   "08/15/2023,6299145770195801",
@@ -169,6 +170,22 @@
   {
    "author": "Sunny Wang",
    "image_src": "Mycena_alcalina_55d036e0-d02d-11f0-81ee-e91b366c2ef8_7.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mycena_alcalina_30129328430084201_dd63f3e0-0357-11f2-9fdc-bb14ecfb0fce_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mycena_alcalina_30129328430084201_dd63f3e0-0357-11f2-9fdc-bb14ecfb0fce_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mycena_alcalina_30129328430084201_dd63f3e0-0357-11f2-9fdc-bb14ecfb0fce_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Mycena_alcalina_30129328430084201_dd63f3e0-0357-11f2-9fdc-bb14ecfb0fce_4.jpg"
   }
  ],
  "names_zhcn": [
@@ -218,5 +235,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/23404951/thumb.jpeg"
   }
  ],
- "timestamp": "20261219-083736"
+ "timestamp": "20261231-093001"
 }

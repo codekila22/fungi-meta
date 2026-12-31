@@ -80,5 +80,21 @@
   "Note": "深褐褶菌，種小名sepiarium意為「籬笆的」，源自拉丁文saepes（籬笆、柵欄），指其常生於木樁、籬笆柱等加工木材上之習性。子實體一年生、無柄、托架狀至覆瓦狀叢生，質地革質，菌蓋表面覆粗毛而具同心環帶，色澤由邊緣蜜橙漸深至中央赭褐；子實層為褶片狀至迷宮狀，黃褐色；引起針葉木材褐腐，常見於針葉樹枯木、樹樁及廢棄木料上。本種為黏褶菌屬之模式種。",
   "GrowthEco": "saprotrophic"
  },
- "timestamp": "20261219-083736"
+ "inaturalist": [
+  {
+   "name": "Gloeophyllum sepiarium",
+   "cname": "Conifer Mazegill",
+   "cname_zh": "深褐褶菌",
+   "url": "https://www.inaturalist.org/taxa/67338",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/13086468/square.jpeg"
+  },
+  {
+   "name": "Gloeophyllum sp. 'sepiarium-PNW01'",
+   "cname": "",
+   "cname_zh": "",
+   "url": "https://www.inaturalist.org/taxa/1707297",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/420624269/square.jpeg"
+  }
+ ],
+ "timestamp": "20261231-093001"
 }

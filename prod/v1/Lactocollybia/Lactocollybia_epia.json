@@ -2,6 +2,7 @@
  "genus": "Lactocollybia",
  "name": "epia",
  "date": [
+  "12/26/2026,30116134948070216",
   "12/02/2026,29716618781355170",
   "07/05/2026,27531391313211272",
   "06/11/2026,27174987218851685",
@@ -392,6 +393,26 @@
   {
    "author": "江志緯",
    "image_src": "Lactocollybia_epia_29716618781355170_98adefc0-f04d-11f1-b7b0-77fd43f6a392_7.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Lactocollybia_epia_30116134948070216_18665d00-032d-11f2-9fdc-bb14ecfb0fce_1.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Lactocollybia_epia_30116134948070216_18665d00-032d-11f2-9fdc-bb14ecfb0fce_2.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Lactocollybia_epia_30116134948070216_18665d00-032d-11f2-9fdc-bb14ecfb0fce_3.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Lactocollybia_epia_30116134948070216_18665d00-032d-11f2-9fdc-bb14ecfb0fce_4.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Lactocollybia_epia_30116134948070216_18665d00-032d-11f2-9fdc-bb14ecfb0fce_5.jpg"
   }
  ],
  "names_zhcn": [
@@ -443,5 +464,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/29239006/thumb.jpg"
   }
  ],
- "timestamp": "20261219-083736"
+ "timestamp": "20261231-093001"
 }

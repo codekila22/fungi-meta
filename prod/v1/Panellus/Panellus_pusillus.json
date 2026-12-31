@@ -2,6 +2,7 @@
  "genus": "Panellus",
  "name": "pusillus",
  "date": [
+  "12/22/2026,30027479563602422",
   "11/20/2026,29526619583688425",
   "08/16/2026,29841018095581904",
   "07/28/2026,27779930381690696",
@@ -400,6 +401,30 @@
   {
    "author": "江志緯",
    "image_src": "Panellus_pusillus_29841018095581904_1982ff20-f6cd-11f1-872c-c14bbe9d81c6_8.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Panellus_pusillus_30027479563602422_25f37fd0-ff44-11f1-9645-15196de64013_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Panellus_pusillus_30027479563602422_25f37fd0-ff44-11f1-9645-15196de64013_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Panellus_pusillus_30027479563602422_25f37fd0-ff44-11f1-9645-15196de64013_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Panellus_pusillus_30027479563602422_25f37fd0-ff44-11f1-9645-15196de64013_4.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Panellus_pusillus_30027479563602422_25f37fd0-ff44-11f1-9645-15196de64013_5.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Panellus_pusillus_30027479563602422_25f37fd0-ff44-11f1-9645-15196de64013_6.jpg"
   }
  ],
  "names_zhcn": [
@@ -454,5 +479,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/5748774/thumb.jpeg"
   }
  ],
- "timestamp": "20261219-083736"
+ "timestamp": "20261231-093001"
 }

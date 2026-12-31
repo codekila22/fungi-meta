@@ -2,6 +2,7 @@
  "genus": "Earliella",
  "name": "scabrosa",
  "date": [
+  "12/29/2026,30133781116305599",
   "11/14/2026,29400715696278815",
   "10/25/2026,29279304498419936",
   "07/18/2026,27771474009203000",
@@ -641,6 +642,38 @@
   {
    "author": "江志緯",
    "image_src": "Earliella_scabrosa_29400715696278815_295a9ff0-e095-11f1-93a3-c9674c0cccb2_9.jpg"
+  },
+  {
+   "author": "何俊霖",
+   "image_src": "Earliella_scabrosa_30133781116305599_194b7040-04b6-11f2-b23e-756344aee21f_1.jpg"
+  },
+  {
+   "author": "何俊霖",
+   "image_src": "Earliella_scabrosa_30133781116305599_194b7040-04b6-11f2-b23e-756344aee21f_2.jpg"
+  },
+  {
+   "author": "何俊霖",
+   "image_src": "Earliella_scabrosa_30133781116305599_194b7040-04b6-11f2-b23e-756344aee21f_3.jpg"
+  },
+  {
+   "author": "何俊霖",
+   "image_src": "Earliella_scabrosa_30133781116305599_194b7040-04b6-11f2-b23e-756344aee21f_4.jpg"
+  },
+  {
+   "author": "何俊霖",
+   "image_src": "Earliella_scabrosa_30133781116305599_194b7040-04b6-11f2-b23e-756344aee21f_5.jpg"
+  },
+  {
+   "author": "何俊霖",
+   "image_src": "Earliella_scabrosa_30133781116305599_194b7040-04b6-11f2-b23e-756344aee21f_6.jpg"
+  },
+  {
+   "author": "何俊霖",
+   "image_src": "Earliella_scabrosa_30133781116305599_194b7040-04b6-11f2-b23e-756344aee21f_7.jpg"
+  },
+  {
+   "author": "何俊霖",
+   "image_src": "Earliella_scabrosa_30133781116305599_194b7040-04b6-11f2-b23e-756344aee21f_8.jpg"
   }
  ],
  "names_zhcn": [
@@ -693,5 +726,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/27689893/thumb.jpg"
   }
  ],
- "timestamp": "20261219-083736"
+ "timestamp": "20261231-093001"
 }

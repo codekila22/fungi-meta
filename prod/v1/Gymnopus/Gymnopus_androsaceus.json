@@ -2,6 +2,7 @@
  "genus": "Gymnopus",
  "name": "androsaceus",
  "date": [
+  "12/24/2026,30144425145241196",
   "07/18/2026,27661457173538018",
   "04/23/2026,27661457173538018",
   "11/22/2024,8620231674753854",
@@ -173,6 +174,22 @@
   {
    "author": "Sunny Wang",
    "image_src": "Gymnopus_androsaceus_27661457173538018_3403c060-84ee-11f1-869d-41845ab2f3d7_14.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Gymnopus_androsaceus_30144425145241196_d8400cc0-04b3-11f2-b23e-756344aee21f_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Gymnopus_androsaceus_30144425145241196_d8400cc0-04b3-11f2-b23e-756344aee21f_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Gymnopus_androsaceus_30144425145241196_d8400cc0-04b3-11f2-b23e-756344aee21f_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Gymnopus_androsaceus_30144425145241196_d8400cc0-04b3-11f2-b23e-756344aee21f_4.jpg"
   }
  ],
  "synonym": [
@@ -240,5 +257,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/466610325/square.jpg"
   }
  ],
- "timestamp": "20261219-083736"
+ "timestamp": "20261231-093001"
 }
