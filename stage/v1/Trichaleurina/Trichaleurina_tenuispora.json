@@ -2,6 +2,7 @@
  "genus": "Trichaleurina",
  "name": "tenuispora",
  "date": [
+  "12/31/2026,30168736066143437",
   "08/18/2026,28105207682496296",
   "06/15/2026,27618653221151747",
   "06/13/2026,27200493322967741",
@@ -420,6 +421,46 @@
   {
    "author": "何俊霖",
    "image_src": "Trichaleurina_javanica_27618653221151747_849cebd0-827f-11f1-b205-db611c601ea1_5.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Trichaleurina_tenuispora_30168736066143437_53d36440-0572-11f2-9689-fd16122db328_1.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Trichaleurina_tenuispora_30168736066143437_53d36440-0572-11f2-9689-fd16122db328_2.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Trichaleurina_tenuispora_30168736066143437_53d36440-0572-11f2-9689-fd16122db328_3.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Trichaleurina_tenuispora_30168736066143437_53d36440-0572-11f2-9689-fd16122db328_4.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Trichaleurina_tenuispora_30168736066143437_53d36440-0572-11f2-9689-fd16122db328_5.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Trichaleurina_tenuispora_30168736066143437_53d36440-0572-11f2-9689-fd16122db328_6.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Trichaleurina_tenuispora_30168736066143437_53d36440-0572-11f2-9689-fd16122db328_7.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Trichaleurina_tenuispora_30168736066143437_53d36440-0572-11f2-9689-fd16122db328_8.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Trichaleurina_tenuispora_30168736066143437_53d36440-0572-11f2-9689-fd16122db328_9.jpg"
+  },
+  {
+   "author": "姜淋友",
+   "image_src": "Trichaleurina_tenuispora_30168736066143437_53d36440-0572-11f2-9689-fd16122db328_10.jpg"
   }
  ],
  "names_zhcn": [
@@ -474,5 +515,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/156210195/thumb.jpg"
   }
  ],
- "timestamp": "20261231-102157"
+ "timestamp": "20270101-090330"
 }
