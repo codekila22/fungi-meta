@@ -223,12 +223,16 @@
   "StalkLengthRangeValuess": "",
   "HeightRangeValuess": "",
   "Rareness": "",
+  "Elevation": "low,mid",
+  "Tropical": "",
   "Seasons": "",
-  "GrowthType": "",
+  "GrowthType": "singly,scattered,grouped",
   "GrowthEnv": "wood",
+  "NearHome": "",
   "Bruising": "",
   "Bioluminescent": "",
   "Edible": "",
+  "Cultivated": "",
   "Smell": "",
   "Taste": "",
   "LookAlikes": "Crepidotus sulphurinus,,",
@@ -237,5 +241,5 @@
   "la_zhtw": "硫磺色靴耳,,",
   "la_zhcn": "硫磺色靴耳,,"
  },
- "timestamp": "20270101-090330"
+ "timestamp": "20270102-114047"
 }

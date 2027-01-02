@@ -2,6 +2,7 @@
  "genus": "Parmelia",
  "name": "fertilis",
  "date": [
+  "12/25/2026,30189952977355079",
   "04/02/2025,9315669335210081",
   "03/16/2025,9430664277043919",
   "05/12/2023,6576892102421165"
@@ -107,6 +108,42 @@
   {
    "author": "蔣珮瑩",
    "image_src": "Parmelia_fertilis_a590f160-1dae-11f0-95d7-35df118472fe_7.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Parmelia_fertilis_30189952977355079_2a073520-065c-11f2-9aea-0d2f325a9448_1.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Parmelia_fertilis_30189952977355079_2a073520-065c-11f2-9aea-0d2f325a9448_2.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Parmelia_fertilis_30189952977355079_2a073520-065c-11f2-9aea-0d2f325a9448_3.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Parmelia_fertilis_30189952977355079_2a073520-065c-11f2-9aea-0d2f325a9448_4.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Parmelia_fertilis_30189952977355079_2a073520-065c-11f2-9aea-0d2f325a9448_5.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Parmelia_fertilis_30189952977355079_2a073520-065c-11f2-9aea-0d2f325a9448_6.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Parmelia_fertilis_30189952977355079_2a073520-065c-11f2-9aea-0d2f325a9448_7.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Parmelia_fertilis_30189952977355079_2a073520-065c-11f2-9aea-0d2f325a9448_8.jpg"
+  },
+  {
+   "author": "陳麗紅",
+   "image_src": "Parmelia_fertilis_30189952977355079_2a073520-065c-11f2-9aea-0d2f325a9448_9.jpg"
   }
  ],
  "names_zhcn": [
@@ -156,5 +193,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/166835535/thumb.jpg"
   }
  ],
- "timestamp": "20270101-090330"
+ "timestamp": "20270102-114047"
 }

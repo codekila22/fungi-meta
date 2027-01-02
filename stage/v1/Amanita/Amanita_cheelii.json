@@ -204,13 +204,18 @@
   "StalkBase": "",
   "StalkDiamRangeValuess": "6,15",
   "StalkLengthRangeValuess": "60,140",
+  "HeightRangeValuess": "",
   "Rareness": "",
+  "Elevation": "low",
+  "Tropical": "",
   "Seasons": "",
   "GrowthType": "",
   "GrowthEnv": "ground",
+  "NearHome": "",
   "Bruising": "",
   "Bioluminescent": "",
   "Edible": "toxic",
+  "Cultivated": "",
   "Smell": "",
   "Taste": "",
   "LookAlikes": "",
@@ -226,5 +231,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/401542003/square.jpg"
   }
  ],
- "timestamp": "20270101-090330"
+ "timestamp": "20270102-114047"
 }

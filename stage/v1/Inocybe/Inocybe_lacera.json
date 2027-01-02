@@ -2,6 +2,7 @@
  "genus": "Inocybe",
  "name": "lacera",
  "date": [
+  "12/31/2026,30186499327700444",
   "10/29/2026,29135296352820752",
   "01/03/2025,27365933316423740"
  ],
@@ -72,6 +73,18 @@
   {
    "author": "黃金興",
    "image_src": "Inocybe_lacera_29135296352820752_7698f7a0-d512-11f1-8047-0fec15490478_5.jpg"
+  },
+  {
+   "author": "黃金興",
+   "image_src": "Inocybe_lacera_30186499327700444_d1d96570-065c-11f2-9aea-0d2f325a9448_1.jpg"
+  },
+  {
+   "author": "黃金興",
+   "image_src": "Inocybe_lacera_30186499327700444_d1d96570-065c-11f2-9aea-0d2f325a9448_2.jpg"
+  },
+  {
+   "author": "黃金興",
+   "image_src": "Inocybe_lacera_30186499327700444_d1d96570-065c-11f2-9aea-0d2f325a9448_3.jpg"
   }
  ],
  "names_zhcn": [
@@ -143,5 +156,5 @@
    "src": ""
   }
  ],
- "timestamp": "20270101-090330"
+ "timestamp": "20270102-114047"
 }

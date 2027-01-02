@@ -2,13 +2,13 @@
  "genus": "Eriopezia",
  "name": "aff. caesia",
  "date": [
-  "01/01/0001"
+  "01/01/2027,30187580180925692"
  ],
  "names_zhtw": [
   "叢生毛絨盤菌之相似種"
  ],
  "names_en": [],
- "url": "https://fungimap.biodiv.tw/pages/1761",
+ "url": "30187580180925692",
  "images": [
   {
    "author": "柯文俊",
@@ -45,6 +45,38 @@
   {
    "author": "柯文俊",
    "image_src": "Eriopezia_aff. caesia_9_CC BY-NC_柯文俊.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Eriopezia_aff. caesia_30187580180925692_53f8edc0-065b-11f2-9aea-0d2f325a9448_1.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Eriopezia_aff. caesia_30187580180925692_53f8edc0-065b-11f2-9aea-0d2f325a9448_2.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Eriopezia_aff. caesia_30187580180925692_53f8edc0-065b-11f2-9aea-0d2f325a9448_3.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Eriopezia_aff. caesia_30187580180925692_53f8edc0-065b-11f2-9aea-0d2f325a9448_4.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Eriopezia_aff. caesia_30187580180925692_53f8edc0-065b-11f2-9aea-0d2f325a9448_5.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Eriopezia_aff. caesia_30187580180925692_53f8edc0-065b-11f2-9aea-0d2f325a9448_6.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Eriopezia_aff. caesia_30187580180925692_53f8edc0-065b-11f2-9aea-0d2f325a9448_7.jpg"
+  },
+  {
+   "author": "江志緯",
+   "image_src": "Eriopezia_aff. caesia_30187580180925692_53f8edc0-065b-11f2-9aea-0d2f325a9448_8.jpg"
   }
  ],
  "names_zhcn": [
@@ -72,13 +104,18 @@
   "StalkBase": "",
   "StalkDiamRangeValuess": "",
   "StalkLengthRangeValuess": "",
+  "HeightRangeValuess": "",
   "Rareness": "",
+  "Elevation": "low",
+  "Tropical": "",
   "Seasons": "",
-  "GrowthType": "",
+  "GrowthType": "grouped",
   "GrowthEnv": "wood",
+  "NearHome": "",
   "Bruising": "",
   "Bioluminescent": "",
   "Edible": "",
+  "Cultivated": "",
   "Smell": "",
   "Taste": "",
   "LookAlikes": "",
@@ -94,5 +131,5 @@
    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/20599105/thumb.jpg"
   }
  ],
- "timestamp": "20270101-090330"
+ "timestamp": "20270102-114047"
 }

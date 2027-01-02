@@ -1,5 +1,5 @@
 {
- "timestamp": "20270101-090330",
+ "timestamp": "20270102-114047",
  "list": [
   "Abortiporus biennis|Polypores|wood|50,150|4294919424,4291998860,4283244288",
   "Absidia sp.1|Parasitic,Molds|parasitic||4294967295",
@@ -582,7 +582,7 @@
   "Coprinopsis cortinata|Agarics|ground|5,20|4290822336,4292664540,4294634455",
   "Coprinopsis friesii|Agarics|wood,leaves,fruit|5,15|4290822336",
   "Coprinopsis insignis|Agarics|ground,debris|0,80|4294967295,4286611584",
-  "Coprinopsis lagopides|Agarics|ground,debris|10,40|4294967295,4286611584",
+  "Coprinopsis lagopides|Agarics|wood,debris|10,40|4294967295,4286611584",
   "Coprinopsis lilacina|Agarics|wood|2,10|4286141768,4293263360",
   "Coprinopsis melanthina|Agarics|wood|40,80|4289309097",
   "Coprinopsis stercorea|Agarics|stool|4,10|4294309365,4294967295",
@@ -1396,6 +1396,7 @@
   "Lophodermium petrakii|Crust/Patch|leaves||4278190080",
   "Lophodermium rhododendri|Crust/Patch|leaves||4278190080",
   "Loreleia marchantiae|Agarics|ground,moss|0,10|4294083840",
+  "Luteodiscus epibryus|Cups,Parasitic|moss,parasitic||4294940928,4294956800",
   "Luteoporia albomarginata|Polypores|wood|20,100|4292519200,4294956800",
   "Lycogala aggregatum|Slime Molds|wood|1,3|4294083840,4278190080,4286141768",
   "Lycogala conicum|Slime Molds|wood||4294919424,4294931200,4288696877",

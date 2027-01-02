@@ -2,6 +2,7 @@
  "genus": "Laccaria",
  "name": "laccata",
  "date": [
+  "12/31/2026,30186470684369975",
   "10/27/2026,29081045541579167",
   "07/25/2026,27708330965517305",
   "06/20/2026,27297698356580570",
@@ -171,6 +172,18 @@
   {
    "author": "黃金興",
    "image_src": "Laccaria_laccata_29081045541579167_e58f4a60-d1f2-11f1-837a-5f83c12d8a46_4.jpg"
+  },
+  {
+   "author": "黃金興",
+   "image_src": "Laccaria_laccata_30186470684369975_ac5bec50-065c-11f2-9aea-0d2f325a9448_1.jpg"
+  },
+  {
+   "author": "黃金興",
+   "image_src": "Laccaria_laccata_30186470684369975_ac5bec50-065c-11f2-9aea-0d2f325a9448_2.jpg"
+  },
+  {
+   "author": "黃金興",
+   "image_src": "Laccaria_laccata_30186470684369975_ac5bec50-065c-11f2-9aea-0d2f325a9448_3.jpg"
   }
  ],
  "names_zhcn": [
@@ -283,5 +296,5 @@
    "src": ""
   }
  ],
- "timestamp": "20270101-090330"
+ "timestamp": "20270102-114047"
 }
